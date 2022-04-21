@@ -15,6 +15,12 @@ Table of Content:
 
     Indent every line of a code block by at least 4 spaces.
 
+```
+git status
+git add
+git commit
+```
+
 Equation example: use"http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}" to generate eq below
 
 ![f1]
