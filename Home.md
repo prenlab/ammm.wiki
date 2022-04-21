@@ -9,7 +9,7 @@ Table of Content:
 # Chapter 1
 ##  topic 1.1
 
-<img src="https://github.com/prenlab/ammm/blob/main/images/2022lab.jpg" width="138">
+<img src="https://github.com/prenlab/ammm/blob/main/images/2022lab.jpg" width="338">
 
 
 # Chapter 2
