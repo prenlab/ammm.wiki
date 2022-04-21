@@ -3,7 +3,7 @@ Advanced Methods for Molecular Modeling
 =chapter 1=
 == topic 1.1==
 
-[[images/2022lab.jpg|Lab Photo]]
+![Lab photo](https://github.com/prenlab/ammm/blob/main/images/2022lab.jpg)
 
 
 =chapter 2=
