@@ -1,5 +1,7 @@
 
- Advanced Methods for Molecular Modeling
+Advanced Methods for Molecular Modeling
+<span style="color:ref">Advanced Methods for Molecular Modeling</span>.
+
 
 
 <img src="https://github.com/prenlab/ammm/blob/main/images/2022lab.jpg" width="50%">
