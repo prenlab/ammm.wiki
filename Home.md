@@ -13,6 +13,7 @@ Table of Content:
 
     Indent every line of a code block by at least 4 spaces.
 
+Equation example: use"http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}" to generate eq below
 ![f1]
 
 [f1]:http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
