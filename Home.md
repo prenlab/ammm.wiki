@@ -1,3 +1,5 @@
+**Advanced Methods for Molecular Modeling**
+
 <img src="https://github.com/prenlab/ammm/blob/main/images/2022lab.jpg" width="50%">
 
 Table of Content:
