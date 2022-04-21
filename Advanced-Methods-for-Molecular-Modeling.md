@@ -6,7 +6,7 @@ Table of Content:
 - [Chapter 2](#chapter-2)
   * [topic 2.1](#topic-21)
 
-# Chapter 1 Molecular Mechanics Models
+# [Chapter 1 Molecular Mechanics Models](https://github.com/prenlab/ammm/wiki/Molecular-Mechanics)
 ##  topic 1.1
 
 
