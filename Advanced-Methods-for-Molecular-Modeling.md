@@ -1,4 +1,4 @@
-Advanced Methods for Molecular Modeling
+
 
 Table of Content:
 - [Chapter 1](#chapter-1)
