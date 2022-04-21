@@ -15,6 +15,7 @@ Table of Content:
 
     Indent every line of a code block by at least 4 spaces.
 
+To format code or text into its own distinct block, use triple backticks.
 ```
 git status
 git add
