@@ -1,4 +1,4 @@
-<span font-size:4em;">Advanced Methods for Molecular Modeling</span>
+<span style="font-family:Papyrus; font-size:4em;">Advanced Methods for Molecular Modeling</span>
 
 <img src="https://github.com/prenlab/ammm/blob/main/images/2022lab.jpg" width="50%">
 
