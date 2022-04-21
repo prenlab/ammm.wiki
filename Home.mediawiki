@@ -3,8 +3,7 @@ Advanced Methods for Molecular Modeling
 =chapter 1=
 == topic 1.1==
 
-https://user-images.githubusercontent.com/5910366/164542233-51974468-a9b1-4cba-a90f-b3e39ac42105.jpg
-
+[[images/2022lab.jpg|Lab Photo]]
 
 
 =chapter 2=
