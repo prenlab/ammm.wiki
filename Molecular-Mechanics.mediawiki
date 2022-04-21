@@ -1,1 +1,1 @@
-<span style="color:red;">Advanced Methods for Molecular Modeling </span>
+<span style="color:red">Advanced Methods for Molecular Modeling</span>
