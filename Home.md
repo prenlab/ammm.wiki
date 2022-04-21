@@ -11,6 +11,7 @@ Table of Content:
 
 <img src="https://github.com/prenlab/ammm/blob/main/images/2022lab.jpg" width="338">
 
-
+![f1]
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
 # Chapter 2
 ## topic 2.1
