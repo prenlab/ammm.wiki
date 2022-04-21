@@ -1,6 +1,5 @@
 
 Advanced Methods for Molecular Modeling
-<span style="color:ref">Advanced Methods for Molecular Modeling</span>.
 
 
 
